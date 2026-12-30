@@ -14,3 +14,11 @@ next.user-config.*
 node_modules
 .next/
 .DS_Store
+# Export estático y caché de TypeScript
+/out/
+tsconfig.tsbuildinfo
+
+# Herramientas locales (las skills se restauran con skills-lock.json)
+.claude/
+.impeccable/round/
+.impeccable/hook.cache.json
