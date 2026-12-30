@@ -1,0 +1,432 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-30T01:29:52.297503+00:00",
+  "title": "Design System: NanoWindowsFilm",
+  "extensions": {
+    "colorMeta": {
+      "ink-night": {
+        "role": "neutral",
+        "displayName": "Ink Night",
+        "canonical": "oklch(0.155 0.028 258)",
+        "cssVar": "--background",
+        "tonalRamp": [
+          "oklch(0.15 0.013 258)",
+          "oklch(0.25 0.021 258)",
+          "oklch(0.35 0.03 258)",
+          "oklch(0.45 0.03 258)",
+          "oklch(0.58 0.03 258)",
+          "oklch(0.7 0.03 258)",
+          "oklch(0.82 0.021 258)",
+          "oklch(0.95 0.013 258)"
+        ]
+      },
+      "ink-surface": {
+        "role": "neutral",
+        "displayName": "Ink Surface",
+        "canonical": "oklch(0.195 0.032 258)",
+        "cssVar": "--card",
+        "tonalRamp": [
+          "oklch(0.15 0.013 258)",
+          "oklch(0.25 0.021 258)",
+          "oklch(0.35 0.03 258)",
+          "oklch(0.45 0.03 258)",
+          "oklch(0.58 0.03 258)",
+          "oklch(0.7 0.03 258)",
+          "oklch(0.82 0.021 258)",
+          "oklch(0.95 0.013 258)"
+        ]
+      },
+      "ink-raised": {
+        "role": "neutral",
+        "displayName": "Ink Raised",
+        "canonical": "oklch(0.225 0.036 258)",
+        "cssVar": "--secondary",
+        "tonalRamp": [
+          "oklch(0.15 0.016 258)",
+          "oklch(0.25 0.025 258)",
+          "oklch(0.35 0.035 258)",
+          "oklch(0.45 0.035 258)",
+          "oklch(0.58 0.035 258)",
+          "oklch(0.7 0.035 258)",
+          "oklch(0.82 0.025 258)",
+          "oklch(0.95 0.016 258)"
+        ]
+      },
+      "ink-field": {
+        "role": "neutral",
+        "displayName": "Ink Field",
+        "canonical": "oklch(0.24 0.035 258)",
+        "cssVar": "--input",
+        "tonalRamp": [
+          "oklch(0.15 0.016 258)",
+          "oklch(0.25 0.025 258)",
+          "oklch(0.35 0.035 258)",
+          "oklch(0.45 0.035 258)",
+          "oklch(0.58 0.035 258)",
+          "oklch(0.7 0.035 258)",
+          "oklch(0.82 0.025 258)",
+          "oklch(0.95 0.016 258)"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "oklch(0.3 0.035 258)",
+        "cssVar": "--border",
+        "tonalRamp": [
+          "oklch(0.15 0.016 258)",
+          "oklch(0.25 0.025 258)",
+          "oklch(0.35 0.035 258)",
+          "oklch(0.45 0.035 258)",
+          "oklch(0.58 0.035 258)",
+          "oklch(0.7 0.035 258)",
+          "oklch(0.82 0.025 258)",
+          "oklch(0.95 0.016 258)"
+        ]
+      },
+      "cold-white": {
+        "role": "neutral",
+        "displayName": "Cold White",
+        "canonical": "oklch(0.96 0.008 250)",
+        "cssVar": "--foreground",
+        "tonalRamp": [
+          "oklch(0.15 0.005 250)",
+          "oklch(0.25 0.007 250)",
+          "oklch(0.35 0.01 250)",
+          "oklch(0.45 0.01 250)",
+          "oklch(0.58 0.01 250)",
+          "oklch(0.7 0.01 250)",
+          "oklch(0.82 0.007 250)",
+          "oklch(0.95 0.005 250)"
+        ]
+      },
+      "fog-text": {
+        "role": "neutral",
+        "displayName": "Fog Text",
+        "canonical": "oklch(0.76 0.03 255)",
+        "cssVar": "--muted-foreground",
+        "tonalRamp": [
+          "oklch(0.15 0.013 255)",
+          "oklch(0.25 0.021 255)",
+          "oklch(0.35 0.03 255)",
+          "oklch(0.45 0.03 255)",
+          "oklch(0.58 0.03 255)",
+          "oklch(0.7 0.03 255)",
+          "oklch(0.82 0.021 255)",
+          "oklch(0.95 0.013 255)"
+        ]
+      },
+      "brand-blue": {
+        "role": "primary",
+        "displayName": "Brand Blue",
+        "canonical": "oklch(0.56 0.2 262)",
+        "cssVar": "--primary",
+        "tonalRamp": [
+          "oklch(0.15 0.09 262)",
+          "oklch(0.25 0.14 262)",
+          "oklch(0.35 0.2 262)",
+          "oklch(0.45 0.2 262)",
+          "oklch(0.58 0.2 262)",
+          "oklch(0.7 0.2 262)",
+          "oklch(0.82 0.14 262)",
+          "oklch(0.95 0.09 262)"
+        ]
+      },
+      "on-blue": {
+        "role": "neutral",
+        "displayName": "On Blue",
+        "canonical": "oklch(0.99 0 0)",
+        "cssVar": "--primary-foreground",
+        "tonalRamp": [
+          "oklch(0.15 0.0 0)",
+          "oklch(0.25 0.0 0)",
+          "oklch(0.35 0 0)",
+          "oklch(0.45 0 0)",
+          "oklch(0.58 0 0)",
+          "oklch(0.7 0 0)",
+          "oklch(0.82 0.0 0)",
+          "oklch(0.95 0.0 0)"
+        ]
+      },
+      "brand-ink": {
+        "role": "primary",
+        "displayName": "Brand Ink",
+        "canonical": "oklch(0.77 0.12 255)",
+        "cssVar": "--brand-ink",
+        "tonalRamp": [
+          "oklch(0.15 0.054 255)",
+          "oklch(0.25 0.084 255)",
+          "oklch(0.35 0.12 255)",
+          "oklch(0.45 0.12 255)",
+          "oklch(0.58 0.12 255)",
+          "oklch(0.7 0.12 255)",
+          "oklch(0.82 0.084 255)",
+          "oklch(0.95 0.054 255)"
+        ]
+      },
+      "focus-ring": {
+        "role": "primary",
+        "displayName": "Focus Ring",
+        "canonical": "oklch(0.7 0.15 258)",
+        "cssVar": "--ring",
+        "tonalRamp": [
+          "oklch(0.15 0.068 258)",
+          "oklch(0.25 0.105 258)",
+          "oklch(0.35 0.15 258)",
+          "oklch(0.45 0.15 258)",
+          "oklch(0.58 0.15 258)",
+          "oklch(0.7 0.15 258)",
+          "oklch(0.82 0.105 258)",
+          "oklch(0.95 0.068 258)"
+        ]
+      },
+      "photo-plate": {
+        "role": "neutral",
+        "displayName": "Photo Plate",
+        "canonical": "oklch(0.94 0.006 255)",
+        "cssVar": "--plate",
+        "tonalRamp": [
+          "oklch(0.15 0.004 255)",
+          "oklch(0.25 0.006 255)",
+          "oklch(0.35 0.008 255)",
+          "oklch(0.45 0.008 255)",
+          "oklch(0.58 0.008 255)",
+          "oklch(0.7 0.008 255)",
+          "oklch(0.82 0.006 255)",
+          "oklch(0.95 0.004 255)"
+        ]
+      },
+      "signal-red": {
+        "role": "error",
+        "displayName": "Signal Red",
+        "canonical": "oklch(0.62 0.2 27)",
+        "cssVar": "--destructive",
+        "tonalRamp": [
+          "oklch(0.15 0.09 27)",
+          "oklch(0.25 0.14 27)",
+          "oklch(0.35 0.2 27)",
+          "oklch(0.45 0.2 27)",
+          "oklch(0.58 0.2 27)",
+          "oklch(0.7 0.2 27)",
+          "oklch(0.82 0.14 27)",
+          "oklch(0.95 0.09 27)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "H1 on home and category heroes; condensed .display style."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section H2s and the step numerals."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "H3s, product names, comparator result heading."
+      },
+      "stat": {
+        "displayName": "Stat",
+        "purpose": "Specification values in the tint comparator."
+      },
+      "body-lead": {
+        "displayName": "Body Lead",
+        "purpose": "Paragraph under each headline, Fog Text."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Lists, FAQ answers, product descriptions."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Form labels and legends, chip captions, footer column heads."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "color-hover",
+        "value": "150ms cubic-bezier(0.4, 0, 0.2, 1)",
+        "purpose": "transition-colors on buttons, links, chips, tiles, strip cells."
+      },
+      {
+        "name": "header-solidify",
+        "value": "300ms background-color, border-color",
+        "purpose": "Header turns solid after 8px scroll."
+      },
+      {
+        "name": "tint-shade",
+        "value": "opacity 500ms ease-out",
+        "purpose": "Comparator shade follows selected film."
+      },
+      {
+        "name": "arrow-nudge",
+        "value": "translateX(4px) 150ms",
+        "purpose": "Category strip arrow on hover."
+      },
+      {
+        "name": "accordion",
+        "value": "chevron rotate 200ms; height accordion-down/up",
+        "purpose": "FAQ open and close."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "scroll-behavior: auto",
+        "purpose": "Only smooth scroll is disabled under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "WhatsApp quote action; the only blue-filled element type.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\"><svg class=\"ds-wa\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z\"/></svg>Cotizar por WhatsApp</a>",
+      "css": ":host{--background:oklch(0.155 0.028 258);--card:oklch(0.195 0.032 258);--secondary:oklch(0.225 0.036 258);--input:oklch(0.24 0.035 258);--border:oklch(0.3 0.035 258);--foreground:oklch(0.96 0.008 250);--muted-foreground:oklch(0.76 0.03 255);--primary:oklch(0.56 0.2 262);--primary-foreground:oklch(0.99 0 0);--brand-ink:oklch(0.77 0.12 255);--ring:oklch(0.7 0.15 258);--plate:oklch(0.94 0.006 255);font-family:Archivo,ui-sans-serif,system-ui,sans-serif;color:var(--foreground)} .ds-btn-primary{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 24px;border-radius:4px;background:var(--primary);color:var(--primary-foreground);font-weight:600;font-size:16px;text-decoration:none;transition:background-color .15s} .ds-btn-primary:hover,.ds-btn-primary:active{background:oklch(0.56 0.2 262/0.9)} .ds-btn-primary:focus-visible{outline:2px solid var(--ring);outline-offset:3px} .ds-wa{width:20px;height:20px}"
+    },
+    {
+      "name": "Compact Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary-compact",
+      "description": "Header quote button.",
+      "html": "<a class=\"ds-btn-compact\" href=\"#\"><svg class=\"ds-wa\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z\"/></svg>Cotizar por WhatsApp</a>",
+      "css": ":host{--background:oklch(0.155 0.028 258);--card:oklch(0.195 0.032 258);--secondary:oklch(0.225 0.036 258);--input:oklch(0.24 0.035 258);--border:oklch(0.3 0.035 258);--foreground:oklch(0.96 0.008 250);--muted-foreground:oklch(0.76 0.03 255);--primary:oklch(0.56 0.2 262);--primary-foreground:oklch(0.99 0 0);--brand-ink:oklch(0.77 0.12 255);--ring:oklch(0.7 0.15 258);--plate:oklch(0.94 0.006 255);font-family:Archivo,ui-sans-serif,system-ui,sans-serif;color:var(--foreground)} .ds-btn-compact{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:4px;background:var(--primary);color:var(--primary-foreground);font-weight:600;font-size:14px;text-decoration:none;transition:background-color .15s} .ds-btn-compact:hover,.ds-btn-compact:active{background:oklch(0.56 0.2 262/0.9)} .ds-btn-compact:focus-visible{outline:2px solid var(--ring);outline-offset:3px} .ds-wa{width:16px;height:16px}"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Secondary hero action; one per hero.",
+      "html": "<a class=\"ds-btn-outline\" href=\"#\">Comparar tonos de lámina</a>",
+      "css": ":host{--background:oklch(0.155 0.028 258);--card:oklch(0.195 0.032 258);--secondary:oklch(0.225 0.036 258);--input:oklch(0.24 0.035 258);--border:oklch(0.3 0.035 258);--foreground:oklch(0.96 0.008 250);--muted-foreground:oklch(0.76 0.03 255);--primary:oklch(0.56 0.2 262);--primary-foreground:oklch(0.99 0 0);--brand-ink:oklch(0.77 0.12 255);--ring:oklch(0.7 0.15 258);--plate:oklch(0.94 0.006 255);font-family:Archivo,ui-sans-serif,system-ui,sans-serif;color:var(--foreground)} .ds-btn-outline{display:inline-flex;align-items:center;height:52px;padding:0 24px;border-radius:4px;border:1px solid oklch(0.96 0.008 250/0.3);background:transparent;color:var(--foreground);font-weight:600;font-size:16px;text-decoration:none;transition:background-color .15s} .ds-btn-outline:hover{background:oklch(0.96 0.008 250/0.1)} .ds-btn-outline:active{background:oklch(0.96 0.008 250/0.15)} .ds-btn-outline:focus-visible{outline:2px solid var(--ring);outline-offset:3px}"
+    },
+    {
+      "name": "Action Link",
+      "kind": "custom",
+      "refersTo": "link-action",
+      "description": "Brand Ink text link with trailing arrow.",
+      "html": "<a class=\"ds-link\" href=\"#\">Ver la ficha técnica completa <svg class=\"ds-arrow\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></a>",
+      "css": ":host{--background:oklch(0.155 0.028 258);--card:oklch(0.195 0.032 258);--secondary:oklch(0.225 0.036 258);--input:oklch(0.24 0.035 258);--border:oklch(0.3 0.035 258);--foreground:oklch(0.96 0.008 250);--muted-foreground:oklch(0.76 0.03 255);--primary:oklch(0.56 0.2 262);--primary-foreground:oklch(0.99 0 0);--brand-ink:oklch(0.77 0.12 255);--ring:oklch(0.7 0.15 258);--plate:oklch(0.94 0.006 255);font-family:Archivo,ui-sans-serif,system-ui,sans-serif;color:var(--foreground)} .ds-link{display:inline-flex;align-items:center;gap:8px;color:var(--brand-ink);font-weight:600;text-decoration:none;text-underline-offset:.2em} .ds-link:hover{text-decoration:underline} .ds-link:active{opacity:.85} .ds-link:focus-visible{outline:2px solid var(--ring);outline-offset:3px} .ds-arrow{width:16px;height:16px}"
+    },
+    {
+      "name": "Tint Chips",
+      "kind": "chip",
+      "refersTo": "tint-chip",
+      "description": "Film selector in the tint comparator; selected chip turns Brand Blue.",
+      "html": "<div class=\"ds-chips\"><button class=\"ds-chip\" aria-pressed=\"false\"><b>AK05</b><span>5 % luz</span></button><button class=\"ds-chip\" aria-pressed=\"true\"><b>AK20</b><span>17 % luz</span></button><button class=\"ds-chip\" aria-pressed=\"false\"><b>AK35</b><span>34 % luz</span></button></div>",
+      "css": ":host{--background:oklch(0.155 0.028 258);--card:oklch(0.195 0.032 258);--secondary:oklch(0.225 0.036 258);--input:oklch(0.24 0.035 258);--border:oklch(0.3 0.035 258);--foreground:oklch(0.96 0.008 250);--muted-foreground:oklch(0.76 0.03 255);--primary:oklch(0.56 0.2 262);--primary-foreground:oklch(0.99 0 0);--brand-ink:oklch(0.77 0.12 255);--ring:oklch(0.7 0.15 258);--plate:oklch(0.94 0.006 255);font-family:Archivo,ui-sans-serif,system-ui,sans-serif;color:var(--foreground)} .ds-chips{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;background:var(--background);padding:16px} .ds-chip{display:flex;flex-direction:column;align-items:flex-start;padding:10px 12px;border-radius:4px;border:1px solid var(--border);background:var(--card);color:var(--foreground);font:inherit;text-align:left;cursor:pointer;transition:border-color .15s,background-color .15s} .ds-chip b{font-size:16px;font-weight:700} .ds-chip span{font-size:12px;color:var(--muted-foreground)} .ds-chip:hover{border-color:oklch(0.77 0.12 255/0.6)} .ds-chip:active{background:var(--secondary)} .ds-chip:focus-visible{outline:2px solid var(--ring);outline-offset:3px} .ds-chip[aria-pressed=true]{background:var(--primary);border-color:var(--primary);color:var(--primary-foreground)} .ds-chip[aria-pressed=true] span{color:oklch(0.99 0 0/0.85)}"
+    },
+    {
+      "name": "Text Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Quote form field on Ink Field.",
+      "html": "<label class=\"ds-field\"><span>Tu nombre</span><input placeholder=\"Ej.: Carlos Mendoza\"></label>",
+      "css": ":host{--background:oklch(0.155 0.028 258);--card:oklch(0.195 0.032 258);--secondary:oklch(0.225 0.036 258);--input:oklch(0.24 0.035 258);--border:oklch(0.3 0.035 258);--foreground:oklch(0.96 0.008 250);--muted-foreground:oklch(0.76 0.03 255);--primary:oklch(0.56 0.2 262);--primary-foreground:oklch(0.99 0 0);--brand-ink:oklch(0.77 0.12 255);--ring:oklch(0.7 0.15 258);--plate:oklch(0.94 0.006 255);font-family:Archivo,ui-sans-serif,system-ui,sans-serif;color:var(--foreground)} .ds-field{display:block;background:var(--background);padding:16px} .ds-field span{font-size:14px;font-weight:600} .ds-field input{display:block;margin-top:8px;width:100%;box-sizing:border-box;padding:12px 14px;border-radius:4px;border:1px solid var(--border);background:var(--input);color:var(--foreground);font:inherit;font-size:16px} .ds-field input::placeholder{color:oklch(0.76 0.03 255/0.8)} .ds-field input:hover{border-color:oklch(0.77 0.12 255/0.5)} .ds-field input:focus-visible{outline:none;border-color:var(--ring);box-shadow:0 0 0 2px oklch(0.7 0.15 258/0.4)}"
+    },
+    {
+      "name": "Choice Tile",
+      "kind": "input",
+      "refersTo": "choice-tile",
+      "description": "Radio or checkbox tile in the quote form; checked shows Brand Blue border and 15% fill.",
+      "html": "<div class=\"ds-tiles\"><label class=\"ds-tile ds-on\"><input type=\"radio\" name=\"b\" checked>Para mi vehículo</label><label class=\"ds-tile\"><input type=\"radio\" name=\"b\">Para mi taller o instalación</label></div>",
+      "css": ":host{--background:oklch(0.155 0.028 258);--card:oklch(0.195 0.032 258);--secondary:oklch(0.225 0.036 258);--input:oklch(0.24 0.035 258);--border:oklch(0.3 0.035 258);--foreground:oklch(0.96 0.008 250);--muted-foreground:oklch(0.76 0.03 255);--primary:oklch(0.56 0.2 262);--primary-foreground:oklch(0.99 0 0);--brand-ink:oklch(0.77 0.12 255);--ring:oklch(0.7 0.15 258);--plate:oklch(0.94 0.006 255);font-family:Archivo,ui-sans-serif,system-ui,sans-serif;color:var(--foreground)} .ds-tiles{display:grid;grid-template-columns:1fr 1fr;gap:8px;background:var(--background);padding:16px} .ds-tile{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:4px;border:1px solid var(--border);background:var(--input);cursor:pointer;transition:border-color .15s} .ds-tile:hover{border-color:oklch(0.77 0.12 255/0.5)} .ds-tile:active{background:var(--secondary)} .ds-tile:focus-within{outline:2px solid var(--ring);outline-offset:3px} .ds-tile input{width:16px;height:16px;accent-color:var(--primary)} .ds-tile.ds-on{border-color:var(--primary);background:oklch(0.56 0.2 262/0.15)}"
+    },
+    {
+      "name": "Category Strip",
+      "kind": "nav",
+      "refersTo": "product-plate",
+      "description": "Hero-foot category links: one bordered panel, cells split by hairline gaps, photo plate thumbnails.",
+      "html": "<ul class=\"ds-strip\"><li><a href=\"#\"><span class=\"ds-thumb\"></span><span class=\"ds-txt\"><b>Accesorios de instalación</b><small>Espátulas, escurridores y cintas nano</small></span><svg class=\"ds-arrow\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></a></li><li><a href=\"#\"><span class=\"ds-thumb\"></span><span class=\"ds-txt\"><b>Seguridad vehicular</b><small>Seguros, tuercas y pernos antirrobo</small></span><svg class=\"ds-arrow\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></a></li></ul>",
+      "css": ":host{--background:oklch(0.155 0.028 258);--card:oklch(0.195 0.032 258);--secondary:oklch(0.225 0.036 258);--input:oklch(0.24 0.035 258);--border:oklch(0.3 0.035 258);--foreground:oklch(0.96 0.008 250);--muted-foreground:oklch(0.76 0.03 255);--primary:oklch(0.56 0.2 262);--primary-foreground:oklch(0.99 0 0);--brand-ink:oklch(0.77 0.12 255);--ring:oklch(0.7 0.15 258);--plate:oklch(0.94 0.006 255);font-family:Archivo,ui-sans-serif,system-ui,sans-serif;color:var(--foreground)} .ds-strip{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);border:1px solid var(--border);border-radius:4px;overflow:hidden} .ds-strip a{display:flex;align-items:center;gap:16px;padding:12px 20px 12px 12px;background:var(--background);color:var(--foreground);text-decoration:none;transition:background-color .15s} .ds-strip a:hover{background:var(--card)} .ds-strip a:active{background:var(--secondary)} .ds-strip a:focus-visible{outline:2px solid var(--ring);outline-offset:3px} .ds-thumb{width:64px;height:64px;flex:none;border-radius:4px;background:var(--plate)} .ds-txt{flex:1;min-width:0} .ds-txt b{display:block;font-weight:600} .ds-txt small{display:block;font-size:14px;color:var(--muted-foreground)} .ds-arrow{width:20px;height:20px;color:var(--brand-ink);transition:transform .15s} .ds-strip a:hover .ds-arrow{transform:translateX(4px)}"
+    },
+    {
+      "name": "Product Card",
+      "kind": "card",
+      "refersTo": "product-plate",
+      "description": "Chromeless product: square photo plate, title, description, quote link.",
+      "html": "<article class=\"ds-product\"><div class=\"ds-plate\"></div><h3>Espátula de moldeado</h3><p>Herramienta profesional para instalar películas y láminas.</p><a href=\"#\"><svg class=\"ds-wa\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z\"/></svg>Cotizar este producto</a></article>",
+      "css": ":host{--background:oklch(0.155 0.028 258);--card:oklch(0.195 0.032 258);--secondary:oklch(0.225 0.036 258);--input:oklch(0.24 0.035 258);--border:oklch(0.3 0.035 258);--foreground:oklch(0.96 0.008 250);--muted-foreground:oklch(0.76 0.03 255);--primary:oklch(0.56 0.2 262);--primary-foreground:oklch(0.99 0 0);--brand-ink:oklch(0.77 0.12 255);--ring:oklch(0.7 0.15 258);--plate:oklch(0.94 0.006 255);font-family:Archivo,ui-sans-serif,system-ui,sans-serif;color:var(--foreground)} .ds-product{display:flex;flex-direction:column;max-width:280px;background:var(--background);padding:16px} .ds-plate{aspect-ratio:1;border-radius:4px;background:var(--plate)} .ds-product h3{margin:20px 0 0;font-size:20px;font-weight:700;line-height:1.375} .ds-product p{margin:8px 0 0;line-height:1.625;color:var(--muted-foreground)} .ds-product a{margin-top:16px;display:inline-flex;align-items:center;gap:8px;color:var(--brand-ink);font-weight:600;text-decoration:none} .ds-product a:hover{text-decoration:underline} .ds-product a:active{opacity:.85} .ds-product a:focus-visible{outline:2px solid var(--ring);outline-offset:3px} .ds-wa{width:16px;height:16px}"
+    },
+    {
+      "name": "Wordmark",
+      "kind": "custom",
+      "refersTo": "link-action",
+      "description": "Text logo; 'Windows' in Brand Ink.",
+      "html": "<a class=\"ds-mark\" href=\"#\">Nano<span>Windows</span>Film</a>",
+      "css": ":host{--background:oklch(0.155 0.028 258);--card:oklch(0.195 0.032 258);--secondary:oklch(0.225 0.036 258);--input:oklch(0.24 0.035 258);--border:oklch(0.3 0.035 258);--foreground:oklch(0.96 0.008 250);--muted-foreground:oklch(0.76 0.03 255);--primary:oklch(0.56 0.2 262);--primary-foreground:oklch(0.99 0 0);--brand-ink:oklch(0.77 0.12 255);--ring:oklch(0.7 0.15 258);--plate:oklch(0.94 0.006 255);font-family:Archivo,ui-sans-serif,system-ui,sans-serif;color:var(--foreground)} .ds-mark{font-size:22px;font-weight:700;letter-spacing:-0.025em;color:var(--foreground);text-decoration:none} .ds-mark span{color:var(--brand-ink)} .ds-mark:hover{opacity:.9} .ds-mark:active{opacity:.8} .ds-mark:focus-visible{outline:2px solid var(--ring);outline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Tinted Glass",
+    "overview": "The site looks like the inside of a car with dark film on the windows: a near-black blue ink everywhere, a cold white for text, and one saturated brand blue that appears only where you can act. It is a deliberate category-standard build: car photo, plain headline, quote in one tap, catalog by category. The finish comes from execution (tight condensed headlines, real product photos, thin hairlines, small radii), not from decoration. The quality bar is LLumar-grade film retail: clear tint comparisons and benefits a visitor can read in seconds.\n\nNothing on the page is ornament. Depth comes from ink steps (night, surface, raised) separated by one-pixel hairlines, never from shadows or glows. Product photography sits on a light plate so the white-background supplier photos read as objects instead of white holes in a dark page. Section rhythm comes from alternating night and surface bands with large vertical padding, not from cards.\n\nConfirmed rejections: generic filler such as icon-card grids, template stat rows, and small labels stacked above headlines. The site sells and does not install, and no visual element may suggest an installation service.",
+    "keyCharacteristics": [
+      "Dark blue ink ground with tonal steps instead of elevation.",
+      "One brand blue, reserved for actions and active states.",
+      "Archivo at a narrowed width axis, heavy, for every headline.",
+      "Real product photos on a light plate, cropped per image.",
+      "Hairline borders and small 4px corners throughout.",
+      "WhatsApp quote as the single primary action, present at every scroll position."
+    ],
+    "rules": [
+      {
+        "name": "The Blue Is a Button Rule",
+        "body": "Brand Blue fills only things you can press or that show a current selection. If an element is blue-filled and clicking it does nothing, it is wrong. Decoration, section backgrounds and headline words never take Brand Blue; reading text that needs the brand hue uses Brand Ink.",
+        "section": "colors"
+      },
+      {
+        "name": "The Ink Steps Rule",
+        "body": "Layers separate by stepping lightness (night to surface to field), with a hairline at the seam. There is no third accent color and no gradient fill except the photo-darkening overlays.",
+        "section": "colors"
+      },
+      {
+        "name": "The Narrow Headline Rule",
+        "body": "Only H1 and H2 (plus the step numerals) are condensed. Titles, body and labels stay at normal width so the condensed voice stays a headline signal, not a texture.",
+        "section": "typography"
+      },
+      {
+        "name": "The Hairline, Not Shadow Rule",
+        "body": "Separation is a 1px Hairline or a tonal step. If a surface needs a shadow to be seen, the ink step is wrong.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** reserve Brand Blue (oklch(0.56 0.2 262)) for buttons, selected states and the active comparator badge; use Brand Ink (oklch(0.77 0.12 255)) for links and arrows.",
+      "**Do** set every H1 and H2 with the `.display` style (Archivo, width 78%, weight 800, line height 0.98, tracking -0.02em).",
+      "**Do** separate layers with ink steps and 1px Hairline (oklch(0.3 0.035 258)) borders.",
+      "**Do** put every product photo on Photo Plate (oklch(0.94 0.006 255)) with its own crop in `lib/catalog.ts`.",
+      "**Do** keep the WhatsApp quote reachable at every scroll position: the header button at 640px and up, the fixed bar below.",
+      "**Do** keep corners at 4px on all interactive and framed elements.",
+      "**Do** keep the wordmark as text with \"Windows\" in Brand Ink."
+    ],
+    "donts": [
+      "**Don't** fill decorative or non-interactive elements with Brand Blue.",
+      "**Don't** add box shadows, glows or colored gradients; the only gradients darken photos into Ink Night.",
+      "**Don't** build icon-card grids, template stat rows or small labels above headlines.",
+      "**Don't** use stock or generated imagery; only real product and vehicle photos.",
+      "**Don't** condense titles, body or labels; the narrow width axis belongs to H1, H2 and step numerals.",
+      "**Don't** show any visual that implies the business installs film (no service badges, no \"installer\" iconography)."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "71b624cb1e65328127b2c0fbc4f8afecb87ce04915c874a7765eeeeb78b4cace"
+  }
+}
